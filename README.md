@@ -1,12 +1,34 @@
-# React + Vite
+# Угадай число (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Небольшая браузерная игра: нужно угадать число от 1 до 100. Есть история попыток и лучший результат (сохраняется в `localStorage`).
 
-Currently, two official plugins are available:
+## Демо (GitHub Pages)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Проект настроен на автодеплой в GitHub Pages через GitHub Actions (`.github/workflows/deploy.yml`).
 
-## Expanding the ESLint configuration
+Чтобы включить Pages:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Settings → Pages**
+- **Build and deployment → Source: GitHub Actions**
+
+После пуша в `main` сайт будет опубликован.
+
+## Локальный запуск
+
+```bash
+npm ci
+npm run dev
+```
+
+## Сборка
+
+```bash
+npm run build
+npm run preview
+```
+
+## Техстек
+
+- React
+- Vite
+- ESLint
